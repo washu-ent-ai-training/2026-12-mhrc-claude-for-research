@@ -137,6 +137,19 @@ Keep it under one page.
 Push back on this plan. List the 3 weakest assumptions still in it, including any ethical problems, then revise the plan to fix them. Be direct.
 ```
 
+**2d, share it (optional; pick one).** Claude makes a real file you can download. File creation must be on
+(**Settings > Capabilities > Code execution and file creation**).
+
+For your advisor:
+```text
+Turn the study plan into a two-page PDF I can email to my faculty advisor. Include a title, today's date, the three sections, and a short "Questions for you" list at the end. Plain, professional formatting.
+```
+
+For your project group:
+```text
+Turn the study plan into a 6-slide PowerPoint I can present to my project group: title, research question, design and measures, recruitment and consent, open decisions, and next steps. A few bullets per slide, with speaker notes.
+```
+
 ### Step 3 · PubMed evidence brief
 
 *What this is for: scoping the literature with PubMed, and knowing when another tool is better.*
