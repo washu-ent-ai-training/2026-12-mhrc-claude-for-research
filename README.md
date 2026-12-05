@@ -53,6 +53,8 @@ citation, so don't cite anything from it.
 Use **Claude Edu** (white icon, red WashU shield) for all of it.
 
 ### Setup · Create the Project
+
+*What this is for: giving Claude a reusable briefing, so every chat starts with your study's rules.*
 1. In Claude, open **Projects** in the sidebar and click **New project**. A **Create a project** box opens.
 2. **What are you working on?** Copy the project name (no period at the end):
    ```text
@@ -69,10 +71,14 @@ Use **Claude Edu** (white icon, red WashU shield) for all of it.
 7. Drag `03_ama_citation_rules.md` into the project's **files**.
 
 ### Step 1 · Tour the Project
+
+*What this is for: showing how a Project gives every chat the same instructions and files.*
 Look at the instructions (a reusable briefing every chat in the Project follows) and the citation rules file
 (reference material Claude can use). Start a new chat inside the Project.
 
 ### Step 2 · Rough notes to study plan
+
+*What this is for: prompt engineering, and how context and push-back turn rough notes into a usable plan.*
 Three prompts in the same chat show how the output changes as the request gets better.
 
 **2a, vague** (paste the contents of `01_rough_notes.txt` where marked):
@@ -106,6 +112,8 @@ Then answer two of its questions, for example:
 ```
 
 ### Step 3 · PubMed evidence brief
+
+*What this is for: scoping the literature with PubMed, and knowing when another tool is better.*
 Turn on the **PubMed** connector. In the same chat:
 ```text
 Using PubMed, find evidence that could inform this study. Search for:
@@ -122,6 +130,8 @@ the ACM Digital Library. Claude with PubMed is good for scoping. For a systemati
 librarian.
 
 ### Step 4 · Save to the Project and use it
+
+*What this is for: reusing work, so a new chat picks up the study without re-explaining it.*
 1. Copy the revised study plan from Step 2 and add it to the Project's files as pasted text with this name:
    ```text
    study_plan
@@ -137,6 +147,8 @@ Draft a short recruitment email for this study, inviting developers to take the 
 You didn't re-explain anything: the study, the consent concerns, and the rules live in the Project.
 
 ### Step 5 · Analyze the data in Claude Code
+
+*What this is for: checking data quality first, then getting an analysis script you can rerun.*
 Open **Claude Code on the web** at [claude.ai/code](https://claude.ai/code), choose this repository
 (`washu-ent-ai-training/2026-12-mhrc-claude-for-research`), and start a session. It runs in a secure cloud copy of
 the repository, which already includes `04_dev_survey_SIMULATED.csv` and `04_data_dictionary.md`.
@@ -151,6 +163,8 @@ Clean the data based on those problems and explain each fix. Then compare heavy,
 ```
 
 ### Step 6 · Check the output
+
+*What this is for: catching errors, fabricated citations, and wrong numbers before you trust the output.*
 **Check 1, fresh-chat critique.** Open a new chat **outside** the Project so it has no context. Paste this, then the
 study plan from Step 2:
 ```text
