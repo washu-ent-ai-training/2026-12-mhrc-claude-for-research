@@ -1,3 +1,5 @@
+[Fictional example notes written for this demo. Not a real study or a real team.]
+
 dev fatigue + AI agents - study idea (rough!!)
 
 most of our developers use AI coding agents now (claude code, copilot agents etc). feels like people are tired in a different way. less typing, way more reviewing. some folks love it, some seem burned out.

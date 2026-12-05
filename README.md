@@ -23,7 +23,9 @@ follows one made-up research idea from start to finish: **do AI coding agents ma
 burned out?**
 
 **Everything here is simulated or written for this demo.** There are no real people, and there's no protected health
-information.
+information. The study idea, teams, and survey responses are fictional and don't describe any real WashU group; any
+resemblance is coincidental. The reference list deliberately mixes real papers with errors and one invented
+citation, so don't cite anything from it.
 
 ## The files
 
