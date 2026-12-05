@@ -54,7 +54,10 @@ Use **Claude Edu** (white icon, red WashU shield) for all of it.
 
 ### Setup · Create the Project
 1. In Claude, open **Projects** in the sidebar and click **New project**. A **Create a project** box opens.
-2. **What are you working on?** Type `Developer Well-Being Study (demo)` (no period at the end).
+2. **What are you working on?** Copy the project name (no period at the end):
+   ```text
+   Developer Well-Being Study (demo)
+   ```
 3. **What are you trying to achieve?** Paste:
    ```text
    Plan and analyze a practice study on whether AI coding agents affect software developers' burnout, code-review habits, and motivation. Simulated data only; for the mHRC seminar demo.
