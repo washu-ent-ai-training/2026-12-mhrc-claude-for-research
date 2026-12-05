@@ -1,0 +1,21 @@
+dev fatigue + AI agents - study idea (rough!!)
+
+most of our developers use AI coding agents now (claude code, copilot agents etc). feels like people are tired in a different way. less typing, way more reviewing. some folks love it, some seem burned out.
+
+main q: are agentic AI tools making developers more burned out or less?? also why do some devs skip reviewing AI-written changes. motivation too - do people still like their jobs
+
+who: developers in our IT org, maybe 40-60 people? could add student workers
+
+measure: burnout (some scale), how many pull requests they review, time spent reviewing, do they trust AI code, motivation
+
+compare heavy AI users vs light users
+
+data: pull PR data from github + a survey
+
+worried about:
+- people wont be honest if their manager is running the survey
+- some teams dont use AI at all
+- how do you even measure fatigue
+- review load is different by team
+
+goal: show AI agents reduce burnout so we can justify more licenses
