@@ -31,9 +31,9 @@ citation, so don't cite anything from it.
 
 | File | What it is | Used in |
 |---|---|---|
-| [`01_rough_notes.txt`](01_rough_notes.txt) | Messy first notes for the study idea | Steps 2–3 |
-| [`02_project_instructions.txt`](02_project_instructions.txt) | Standing instructions that make Claude act as a careful research assistant | Step 1 |
-| [`03_ama_citation_rules.md`](03_ama_citation_rules.md) | A short summary of the AMA citation rules Claude should follow | Steps 1, 4, 6 |
+| [`02_project_instructions.txt`](02_project_instructions.txt) | Standing instructions that make Claude act as a careful research assistant | Project setup |
+| [`03_ama_citation_rules.md`](03_ama_citation_rules.md) | A short summary of the AMA citation rules Claude should follow | Project setup |
+| [`01_rough_notes.txt`](01_rough_notes.txt) | Messy first notes for the study idea | Step 2 |
 | [`04_dev_survey_SIMULATED.csv`](04_dev_survey_SIMULATED.csv) | A simulated survey of 240 developers, with some problems hidden in it | Step 5 |
 | [`04_data_dictionary.md`](04_data_dictionary.md) | What each survey column means | Step 5 |
 | [`06_flawed_references.md`](06_flawed_references.md) | A reference list with deliberate errors | Step 6 |
@@ -42,79 +42,114 @@ citation, so don't cite anything from it.
 
 | Step | What you do | What it shows |
 |:-:|---|---|
-| 1 | Create a Project and add `02_project_instructions.txt` and `03_ama_citation_rules.md` | **Reusable instructions:** set Claude up once for your work |
-| 2 | Turn `01_rough_notes.txt` into a study plan | **Rough notes → organized plan**, with open decisions for the investigator |
-| 3 | Start vague, refine, then ask Claude to push back | **Prompt engineering** |
-| 4 | Search PubMed and summarize what's known | **Literature search**, and when to use other tools |
-| 5 | Check and analyze the survey data | **Checking output:** find data problems, then verify a number |
-| 6 | Check the reference list | **Checking output:** catch bad citations |
+| Setup | Create a Project with the instructions and citation rules | **Reusable instructions:** set Claude up once for your work |
+| 1 | Tour the Project and start a chat in it | Where reusable instructions and files live |
+| 2 | Turn rough notes into a study plan: vague, refined, then push back | **Prompt engineering** |
+| 3 | Search PubMed and write an evidence brief | **Literature search**, and when to use other tools |
+| 4 | Save the plan and brief to the Project, then use them in a new chat | **Projects** as shared memory |
+| 5 | Check and analyze the survey data in Claude Code | **Working with data** on your computer |
+| 6 | Critique the plan, check the references, recompute a number | **Checking output** |
 
 Use **Claude Edu** (white icon, red WashU shield) for all of it.
 
-### Step 1 · Set Claude up for your work
-Create a Project named **Developer fatigue study**. Paste `02_project_instructions.txt` into the Project instructions,
-and add `03_ama_citation_rules.md` to the Project files. Do every other step in a chat inside this Project.
+### Setup · Create the Project
+1. In Claude, open **Projects** in the sidebar and create a new project.
+2. Name it **Developer Well-Being Study (demo)**.
+3. Open the project's instructions and paste the contents of `02_project_instructions.txt`.
+4. Drag `03_ama_citation_rules.md` into the project's files.
 
-### Step 2 · Rough notes → study plan
-Attach `01_rough_notes.txt`:
-```
-These are my rough notes for a study. Turn them into an organized study plan:
-a protocol outline, recruitment considerations, and a table of open decisions
-I still need to make, with options for each.
-```
-Look for: does it flag that the manager is running the survey, that the goal is biased, and that there's no primary outcome?
+### Step 1 · Tour the Project
+Look at the instructions (a reusable briefing every chat in the Project follows) and the citation rules file
+(reference material Claude can use). Start a new chat inside the Project.
 
-### Step 3 · Vague → refined → push back
-Start vague:
-```
-Help me study AI and burnout.
-```
-Then refine:
-```
-I'm planning a survey of 40–60 developers in a university IT organization about
-whether AI coding agents affect burnout, code-review habits, and motivation.
-Suggest a primary outcome and two validated scales to measure it, in a short table.
-```
-Then ask it to push back:
-```
-Now question my assumptions. What are the weakest parts of this study design,
-and what would a skeptical reviewer say?
+### Step 2 · Rough notes to study plan
+Three prompts in the same chat show how the output changes as the request gets better.
+
+**2a, vague** (paste the contents of `01_rough_notes.txt` where marked):
+```text
+Turn these notes into a study plan.
+
+[paste 01_rough_notes.txt here]
 ```
 
-### Step 4 · Literature search
-Turn on the **PubMed** connector (or web search):
-```
-Find 4–6 peer-reviewed studies on burnout or cognitive load from AI tools in
-knowledge work. Give AMA-style references with PMID and DOI, a one-line finding
-for each, and tell me where another database would be better.
-```
-Open every link. Claude is good for getting oriented, but it isn't a systematic review. For software engineering
-research, also search arXiv or the ACM Digital Library. For a full review, work with a librarian.
+**2b, refined:**
+```text
+Let's try again with more direction. I'm a researcher new to this area, and this plan is for a faculty advisor who will judge whether it's ready for IRB review.
 
-### Step 5 · Check, then analyze, the data
-Attach `04_dev_survey_SIMULATED.csv` and `04_data_dictionary.md`:
+Write the study plan with exactly three sections:
+1. Protocol outline: research question, design, participants, measures, and analysis.
+2. Recruitment considerations: who, how, consent, and anything that could pressure people to take part.
+3. Open decisions: choices I still need to make, each with the options and their tradeoffs.
+
+Keep it under one page.
 ```
-Before any analysis, check this data for problems: duplicates, test rows,
-impossible values, inconsistent labels, and blanks. List each problem with a row
-count and a proposed fix. Don't change anything yet.
+
+**2c, push back:**
+```text
+Before you revise anything, push back on me. Ask me up to 5 questions you need answered, and list the 3 weakest assumptions in my notes, including any ethical problems. Be direct.
+```
+
+Then answer two of its questions, for example:
+```text
+1. This is internal quality improvement for now, but it might become research later.
+2. The primary outcome should be work exhaustion. Now revise the plan.
+```
+
+### Step 3 · PubMed evidence brief
+Turn on the **PubMed** connector. In the same chat:
+```text
+Using PubMed, find evidence that could inform this study. Search for:
+1. Burnout, fatigue, motivation, and well-being in software developers or IT workers, including remote work and isolation.
+2. How people rely on or check AI-generated work (automation bias, overreliance).
+3. AI tools and workload in other professions, such as clinicians reviewing AI-written notes.
+
+Exclude papers by authors affiliated with Washington University in St. Louis.
+
+Write a one-page evidence brief: a one-sentence answer first, then short sections by theme, then numbered AMA references with PMIDs and DOIs. Say plainly where the evidence is thin, and tell me which questions PubMed can't answer and which databases would.
+```
+PubMed covers health and behavioral science but barely covers software engineering; that research is on arXiv and in
+the ACM Digital Library. Claude with PubMed is good for scoping. For a systematic review, start with a Becker Library
+librarian.
+
+### Step 4 · Save to the Project and use it
+1. Copy the revised study plan from Step 2 and add it to the Project's files as pasted text named **study_plan**.
+2. Do the same with the evidence brief from Step 3, named **evidence_brief**.
+3. Start a **new chat inside the Project**:
+```text
+Draft a short recruitment email for this study, inviting developers to take the survey. Follow our project rules and the study plan.
+```
+You didn't re-explain anything: the study, the consent concerns, and the rules live in the Project.
+
+### Step 5 · Analyze the data in Claude Code
+Put `04_dev_survey_SIMULATED.csv` and `04_data_dictionary.md` in a folder, and start Claude Code in that folder.
+(No Claude Code? Attach both files to a chat in the Project instead.)
+```text
+Read the data dictionary, then look at 04_dev_survey_SIMULATED.csv. Tell me what's in it and list every data quality problem you find, with row counts. Don't change anything yet.
 ```
 Then:
-```
-Apply the fixes. Compare none, light, and heavy AI agent users on review hours,
-exhaustion, motivation, and trust in AI code. What does this data show, and
-what can't it show?
-```
-Then check one number a second way:
-```
-Recompute the mean exhaustion for heavy users a different way and show your work.
+```text
+Clean the data based on those problems and explain each fix. Then compare heavy, light, and no agent users on review hours, exhaustion, motivation, and trust in AI code. Make one clear chart, and save the cleaning and analysis as a script I can rerun. Remind me what this data can and can't show.
 ```
 
-### Step 6 · Check the references
-Attach `06_flawed_references.md`:
+### Step 6 · Check the output
+**Check 1, fresh-chat critique.** Open a new chat **outside** the Project so it has no context. Paste this, then the
+study plan from Step 2:
+```text
+You are a skeptical methodologist reviewing a study plan you did not write. List its errors, unsupported claims, ethical risks, and weak assumptions. Be specific and blunt. Do not rewrite it.
+
+[paste the study plan here]
 ```
-Check each reference against PubMed. For each one, say whether the authors,
-title, journal, year, PMID, and DOI match a real paper, and whether it follows
-the AMA rules in this project. Flag anything you can't verify.
+
+**Check 2, citation check.** Back in the Project, paste this and the contents of `06_flawed_references.md`:
+```text
+Check each reference below. Look up every PMID in PubMed and confirm the title, first author, year, and journal match. Also check AMA style against our citation rules. Report the results in a table: reference number, status (correct, error, or not found), and what's wrong.
+
+[paste 06_flawed_references.md here]
+```
+
+**Check 3, recompute a number.** In Claude Code (or the same chat):
+```text
+Recompute the average exhaustion score for heavy agent users a different way, without reusing your earlier code, and tell me whether it matches.
 ```
 
 ## Before you trust any output
