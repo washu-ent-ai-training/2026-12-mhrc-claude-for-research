@@ -136,9 +136,9 @@ unapproved AI tool, contact the HIPAA Privacy Office.
 
 ## About
 
-- **Read-only.** Issues and pull requests aren't monitored. Download a copy to experiment.
+- **Read-only, for WashU internal use.** WashU faculty, staff, and students may download a copy to experiment; see [LICENSE](LICENSE).
 - **Available until March 1, 2027.**
 - **For education only.** The study idea, data, and references were written for teaching.
   Nothing here is medical, statistical, or regulatory advice.
 
-<p align="center"><sub>mHealth Research Core · Institute of Clinical and Translational Sciences · WashU IT Enterprise AI<br>Washington University in St. Louis</sub></p>
+<p align="center"><sub>mHealth Research Core · Institute of Clinical and Translational Sciences · WashU IT Enterprise AI<br>Washington University in St. Louis<br>For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>
