@@ -137,8 +137,11 @@ Draft a short recruitment email for this study, inviting developers to take the 
 You didn't re-explain anything: the study, the consent concerns, and the rules live in the Project.
 
 ### Step 5 · Analyze the data in Claude Code
-Put `04_dev_survey_SIMULATED.csv` and `04_data_dictionary.md` in a folder, and start Claude Code in that folder.
-(No Claude Code? Attach both files to a chat in the Project instead.)
+Open **Claude Code on the web** at [claude.ai/code](https://claude.ai/code), choose this repository
+(`washu-ent-ai-training/2026-12-mhrc-claude-for-research`), and start a session. It runs in a secure cloud copy of
+the repository, which already includes `04_dev_survey_SIMULATED.csv` and `04_data_dictionary.md`.
+(Or start Claude Code on your computer in a folder with those two files. No Claude Code? Attach both files to a chat
+in the Project instead.)
 ```text
 Read the data dictionary, then look at 04_dev_survey_SIMULATED.csv. Tell me what's in it and list every data quality problem you find, with row counts. Don't change anything yet.
 ```
@@ -163,7 +166,7 @@ Check each reference below. Look up every PMID in PubMed and confirm the title, 
 [paste 06_flawed_references.md here]
 ```
 
-**Check 3, recompute a number.** In Claude Code (or the same chat):
+**Check 3, recompute a number.** In the same Claude Code session (or chat):
 ```text
 Recompute the average exhaustion score for heavy agent users a different way, without reusing your earlier code, and tell me whether it matches.
 ```
