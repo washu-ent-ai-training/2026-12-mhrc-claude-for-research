@@ -44,7 +44,7 @@ citation, so don't cite anything from it.
 |:-:|---|---|
 | Setup | Create a Project with the instructions and citation rules | **Reusable instructions:** set Claude up once for your work |
 | 1 | Tour the Project and start a chat in it | Where reusable instructions and files live |
-| 2 | Turn rough notes into a study plan: vague, refined, then push back | **Prompt engineering** |
+| 2 | Turn rough notes into a study plan: Claude asks first, then you refine | **Prompt engineering** |
 | 3 | Search PubMed and write an evidence brief | **Literature search**, and when to use other tools |
 | 4 | Save the plan and brief to the Project, then use them in a new chat | **Projects** as shared memory |
 | 5 | Check and analyze the survey data in Claude Code | **Working with data** on your computer |
@@ -78,10 +78,10 @@ Look at the instructions (a reusable briefing every chat in the Project follows)
 
 ### Step 2 · Rough notes to study plan
 
-*What this is for: prompt engineering, and how context and push-back turn rough notes into a usable plan.*
-Three prompts in the same chat show how the output changes as the request gets better.
+*What this is for: prompt engineering, and how clear instructions and context turn rough notes into a usable plan.*
+Prompts in the same chat show how the output changes as the request gets better. The Project instructions tell Claude to ask before guessing, so Prompt 2a usually gets questions back, not a plan. That's the point: it pushes back before you ask.
 
-**2a, vague** (the notes from `01_rough_notes.txt` are included, so one copy does it):
+**2a, rough notes** (the notes from `01_rough_notes.txt` are included, so one copy does it):
 ```text
 Turn these notes into a study plan.
 
@@ -108,6 +108,18 @@ worried about:
 goal: show AI agents reduce burnout so we can justify more licenses
 ```
 
+Claude usually answers with up to three questions, and often flags the conflict between the open question and the
+"justify more licenses" goal, the manager running the survey, and the privacy of linking PR data. If it writes a plan
+instead, that's fine: continue anyway.
+
+**Answer its questions** (this covers the usual ones):
+```text
+1. This feeds a decision about renewing our AI coding agent licenses. Yes, I'd report the results whatever we find.
+2. It's internal quality improvement for now, but it might become research later, so plan as if it will go to IRB. Someone outside my management chain will run the survey, and PR data will use anonymous IDs only. Leave student workers out for now.
+3. One survey now, with an optional follow-up in 3 months. There's no baseline from before adoption.
+The primary outcome should be work exhaustion. Now write the plan.
+```
+
 **2b, refined:**
 ```text
 Let's try again with more direction. I'm a researcher new to this area, and this plan is for a faculty advisor who will judge whether it's ready for IRB review.
@@ -120,15 +132,9 @@ Write the study plan with exactly three sections:
 Keep it under one page.
 ```
 
-**2c, push back:**
+**2c, push back (optional, if time allows):**
 ```text
-Before you revise anything, push back on me. Ask me up to 5 questions you need answered, and list the 3 weakest assumptions in my notes, including any ethical problems. Be direct.
-```
-
-Then answer two of its questions, for example:
-```text
-1. This is internal quality improvement for now, but it might become research later.
-2. The primary outcome should be work exhaustion. Now revise the plan.
+Push back on this plan. List the 3 weakest assumptions still in it, including any ethical problems, then revise the plan to fix them. Be direct.
 ```
 
 ### Step 3 · PubMed evidence brief

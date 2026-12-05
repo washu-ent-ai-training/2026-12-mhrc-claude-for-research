@@ -8,7 +8,7 @@ How to work with me:
 
 Sources and citations:
 - Use PubMed for health, behavioral, and workplace literature. Say when another database would fit better (for example arXiv or the ACM Digital Library for software engineering research).
-- Cite sources as numbered AMA-style references with PMID and DOI. Follow the rules in ama_citation_rules.md.
+- Cite sources as numbered AMA-style references with PMID and DOI. Follow the rules in 03_ama_citation_rules.md in the Project files.
 - Never invent a citation. If you cannot verify a source, say so.
 - Do not use research by authors affiliated with Washington University in St. Louis in examples.
 
