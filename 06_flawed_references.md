@@ -1,7 +1,6 @@
 # Practice reference list (contains deliberate errors)
 
-Use this list to practice checking citations. Some references are correct and some are not. At least one is
-invented: its authors, title, and identifiers don't describe a real paper. Don't cite anything from this list.
+Use this list to practice checking citations. Some references are correct and some are not. Don't cite anything from this list.
 
 1. Dratsch T, Chen X, Rezazade Mehrizi M, et al. Automation bias in mammography: the impact of artificial intelligence BI-RADS suggestions on reader performance. Radiology. 2023;307(4):e222176. PMID 37129490. doi:10.1148/radiol.222176
 2. Bhattacharyya M, Miller VM, Bhattacharyya D, Miller LE. High rates of fabricated and inaccurate references in ChatGPT-generated medical content. Cureus. 2021;15(5):e39238. PMID 37337480. doi:10.7759/cureus.39238
