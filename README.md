@@ -122,8 +122,14 @@ the ACM Digital Library. Claude with PubMed is good for scoping. For a systemati
 librarian.
 
 ### Step 4 · Save to the Project and use it
-1. Copy the revised study plan from Step 2 and add it to the Project's files as pasted text named **study_plan**.
-2. Do the same with the evidence brief from Step 3, named **evidence_brief**.
+1. Copy the revised study plan from Step 2 and add it to the Project's files as pasted text with this name:
+   ```text
+   study_plan
+   ```
+2. Do the same with the evidence brief from Step 3, with this name:
+   ```text
+   evidence_brief
+   ```
 3. Start a **new chat inside the Project**:
 ```text
 Draft a short recruitment email for this study, inviting developers to take the survey. Follow our project rules and the study plan.
