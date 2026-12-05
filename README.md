@@ -53,10 +53,17 @@ citation, so don't cite anything from it.
 Use **Claude Edu** (white icon, red WashU shield) for all of it.
 
 ### Setup · Create the Project
-1. In Claude, open **Projects** in the sidebar and create a new project.
-2. Name it **Developer Well-Being Study (demo)**.
-3. Open the project's instructions and paste the contents of `02_project_instructions.txt`.
-4. Drag `03_ama_citation_rules.md` into the project's files.
+1. In Claude, open **Projects** in the sidebar and click **New project**. A **Create a project** box opens.
+2. **What are you working on?** Type `Developer Well-Being Study (demo)` (no period at the end).
+3. **What are you trying to achieve?** Paste:
+   ```text
+   Plan and analyze a practice study on whether AI coding agents affect software developers' burnout, code-review habits, and motivation. Simulated data only; for the mHRC seminar demo.
+   ```
+4. **Visibility:** leave it on **Private**. (Public projects are turned off at WashU.)
+5. Click **Create project**.
+6. In the new project, open the project **instructions** and paste the contents of `02_project_instructions.txt`.
+   This is separate from the description in step 3: the instructions are what every chat follows.
+7. Drag `03_ama_citation_rules.md` into the project's **files**.
 
 ### Step 1 · Tour the Project
 Look at the instructions (a reusable briefing every chat in the Project follows) and the citation rules file
