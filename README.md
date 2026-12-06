@@ -194,7 +194,7 @@ the repository, which already includes `04_dev_survey_SIMULATED.csv` and `04_dat
 (Or start Claude Code on your computer in a folder with those two files. No Claude Code? Attach both files to a chat
 in the Project instead.)
 ```text
-Read the data dictionary, then look at 04_dev_survey_SIMULATED.csv. Tell me what's in it and list every data quality problem you find, with row counts. Don't change anything yet.
+In the repo washu-ent-ai-training/2026-12-mhrc-claude-for-research, read 04_data_dictionary.md, then look at 04_dev_survey_SIMULATED.csv. Tell me what's in it and list every data quality problem you find, with row counts. Don't change anything yet.
 ```
 Then:
 ```text
