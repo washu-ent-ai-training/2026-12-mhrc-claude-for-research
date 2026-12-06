@@ -188,7 +188,7 @@ You didn't re-explain anything: the study, the consent concerns, and the rules l
 ### Step 5 · Analyze the data in Claude Code
 
 *What this is for: checking data quality first, then getting an analysis script you can rerun.*
-Open **Claude Code** at [claude.ai/code](https://claude.ai/code) (or the **Code** tab in the Claude desktop app), choose this repository
+Open **Claude Code on the web** at [claude.ai/code](https://claude.ai/code), choose this repository
 (`washu-ent-ai-training/2026-12-mhrc-claude-for-research`), and start a session. It runs in a secure cloud copy of
 the repository, which already includes `04_dev_survey_SIMULATED.csv` and `04_data_dictionary.md`.
 (Or start Claude Code on your computer in a folder with those two files. No Claude Code? Attach both files to a chat
